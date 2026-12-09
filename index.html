@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+        crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8Pgc24vm-RzKPPeYXsGenG8pMG_HWneEfDkeHGCXFmMxWp3mHlZnRh48&s=10">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-light bg-info">
+        <div class="container-fluid">
+
+            <a class="navbar-brand d-flex align-items-center" href="">
+                <img style="height: 80px; width: 80px;"
+                    src="https://assets-v2.lottiefiles.com/a/a6cff2b6-1184-11ee-9585-cf9346a3e9cf/9VDK4XsLMn.gif"
+                    alt="Expense Tracker">
+
+                <span class="fs-3 text-light ms-3">Expense Tracker</span>
+            </a>
+
+        </div>
+    </nav>
+
+
+    <!-- Expense Form -->
+
+    <div class="container mt-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-6 border border-info rounded p-4 shadow">
+
+                <h2 class="text-center text-info mb-4">Expense Tracker</h2>
+
+                <div class="p-2">
+                    <input class="form-control p-2 mb-3" id="ename"
+                        type="text" placeholder="Expense Name">
+                    <input class="form-control p-2 mb-3" id="eamount"
+                        type="number" placeholder="Amount">
+                    <input class="form-control p-2 mb-3" id="ecat"
+                        type="text" placeholder="Category">
+                    <input class="form-control p-2 mb-3" id="edate"
+                        type="date">
+                </div>
+                <div class="text-center">
+                    <button onclick="addAmount()" class="btn btn-info text-light">
+                        Add Expense
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="result"></div>
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
